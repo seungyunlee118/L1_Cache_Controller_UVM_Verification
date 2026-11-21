@@ -54,7 +54,7 @@ sim/vivado/     Makefile, regress.bat / run.bat                        <- origin
 
 ## 1. Design
 
-<img width="893" height="527" alt="L1 cache block diagram" src="https://github.com/user-attachments/assets/605ab956-8489-4566-8bd6-9132d8ddcdcb" />
+<img width="1717" height="1084" alt="cache" src="https://github.com/user-attachments/assets/4d8e5127-950b-4f1c-bc78-7983a1ac4c55" />
 
 | | |
 |---|---|
